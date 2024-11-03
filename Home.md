@@ -1,3 +1,3 @@
 Welcome to the Magang-Dishub-PJU wiki!
 
-Silahkan ikuti step 1 sampai step 6, ikuti setiap perintah dengan seksama untuk menghindari kesalahan atau error, sekian terimakasih
+Silahkan ikuti step 1 sampai step 6, ikuti setiap perintah dengan seksama untuk menghindari kesalahan atau error, **jika sudah step 1 langsung saja ke step 2**. Sekian terimakasih
