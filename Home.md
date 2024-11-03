@@ -1,1 +1,1 @@
-Welcome to the Magang-Dishub-PJU wiki!
+Selamat datang nandy, mohon ikuti semua step supaya aplikasi yang akan dibangun dapat berjalan lancar
